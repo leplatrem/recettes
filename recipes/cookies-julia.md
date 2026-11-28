@@ -1,8 +1,9 @@
 ---
 title: Cookies
 preparation: 5min
+repos: 1h
 cuisson: 10min
-portions: 9
+portions: 10
 tags: dessert, biscuits
 lang: fr
 ---
@@ -13,28 +14,42 @@ Version de Julia.
 
 ## Étape 1
 
-*Mettre le four à chauffer* à **200ºC**.
+*Mettre le four à chauffer* à **180ºC**, chaleur statique.
 
 ## Étape 2
 
-*Cuire* {{ 115g de beurre }} à la poêle jusqu'à obtenir un beurre noisette (6-7min).
+*Cuire* {{ 230g de beurre }} à la poêle jusqu'à obtenir un beurre noisette (légère coloration, 6-7min).
 
 ## Étape 3
 
-*Mélanger* dans un premier bol {{ 160g de farine }}, {{ 1 pincée de sel }}, et {{ 1/2 cac de bicarbonate de sodium }}.
+*Mélanger* dans un premier bol {{ 330g de farine T55 à 12% de protéines }}, {{ 6g de sel }}, {{ 2.5g de levure chimique }} et {{ 2.5g de bicarbonate de sodium }}.
 
 ## Étape 4
 
-Attendre que le beurre soit refroidi.
+Attendre que le beurre soit **bien refroidi**, au bain marie d'eau glacée, jusqu'à texture pomade.
 
-Dans un deuxième bol, *mélanger* {{ 70g de sucre blanc }} avec {{ 80g de sucre brun }}, et *incorporer* le beurre.
+Dans un deuxième bol, *mélanger* {{ 100g de sucre blanc }} avec {{ 200g de sucre brun humide }}, et *incorporer* le beurre. *Battre* à la fourchette jusqu'à obtenir une crème mousseuse, 10min environ.
 
-*Ajouter* {{ 1 oeuf }} et {{ 1 cac d'arôme de vanille }}, et bien mélanger.
+*Ajouter* {{ 2 oeufs entiers }} et {{ 1 jaune d'oeuf }} et {{ 1 cac d'arôme de vanille }}, et bien mélanger.
 
 ## Étape 5
 
-*Mélanger les deux bols*, sans trop remuer pour garder de la texture, *ajouter* les {{ pépites de chocolat }}.
+*Mélanger les deux bols*, sans trop remuer pour garder de la texture, *ajouter* les {{ 250g de pépites de chocolat }}.
 
 ## Étape 6
 
+Laisser *reposer* **1H** minimum.
+
+## Étape 7
+
+*Formez* 10 boules de 115g.
+
+## Étape 8
+
 *Mettre au four* entre 8min et 10min.
+
+## Étape 8
+
+*Déposer* quelques cristaux de {{ fleur de sel }} après cuisson.
+
+
