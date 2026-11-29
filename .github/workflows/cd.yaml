@@ -33,13 +33,23 @@ jobs:
           key: recettes-images-${{ github.sha }}
           restore-keys: recettes-images-
       - name: Build recipe website
-        run: recettes build recipes --destination site --title "Mes Recettes" --lang fr
+        run: recettes build recipes --destination site --title "Mes Recettes" --lang fr --recipes-folder "" --base-url https://recettes.leplat.re/
+      - name: Compute picture cache key
+        id: cache-key
+        run: echo "key=recettes-images-${{ hashFiles('.recettes-cache/**') }}" >> "$GITHUB_OUTPUT"
       - name: Save picture cache
         if: steps.cache-key.outputs.key != steps.restore-cache.outputs.cache-matched-key
         uses: actions/cache/save@v4
         with:
           path: .recettes-cache
           key: ${{ steps.cache-key.outputs.key }}
+      - name: Redirect old recipe URLs
+        run: |
+          mkdir -p site/recipes
+          for f in site/*.html; do
+            n=$(basename "$f"); [ "$n" = index.html ] && continue
+            printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../%s"><link rel="canonical" href="../%s"><a href="../%s">→</a>\n' "$n" "$n" "$n" > "site/recipes/$n"
+          done
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
