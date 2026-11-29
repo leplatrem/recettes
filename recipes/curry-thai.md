@@ -1,6 +1,7 @@
 ---
 title: Curry thaï
 preparation: 30min
+portions: 4
 tags: plat
 lang: fr
 ---
@@ -9,15 +10,15 @@ lang: fr
 
 ## Étape 1
 
-*Chauffer* {{ 2 cas d'huile }} avec la {{ pâte de curry }}.
+*Chauffer* {{ 2 cas d'huile }} avec {{ 3 cas de pâte de curry }}.
 
 ## Étape 2
 
-*Ajouter* {{ 0.5L de lait de coco }}, puis la {{ citronnelle }}, les {{ feuilles de kaffir }}, l'{{ ail }} et le {{ nuoc-mâm }}.
+*Ajouter* {{ 0.5L de lait de coco }}, puis la {{ citronnelle }}, les {{ feuilles de kaffir }}, l'{{ ail }} et {{ 2 cas de nuoc-mâm (fish sauce) }}.
 
 ## Étape 3
 
-*Ajouter* les {{ oignons }}, les {{ carottes }} (et la {{ viande }}).
+*Ajouter* {{ 1 oignon }}, les {{ 2 carottes }} (et la {{ viande }}).
 
 ## Étape 4
 
@@ -29,7 +30,7 @@ lang: fr
 
 ## Étape 6
 
-*Ajouter* les {{ courgettes }}, {{ aubergines }} et le {{ potimarron }}.
+Cuire quelques minutes, puis *ajouter* {{ 1 courgette }}, {{ 1/2 aubergine }} et du {{ potimarron }}.
 
 ## Étape 7
 
