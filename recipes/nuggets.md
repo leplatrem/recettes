@@ -1,13 +1,13 @@
 ---
 title: Nuggets de poulet
-portions: 4
+portions: 20
 preparation: 30min
 repos: 30min au congélateur
 tags: plat, viande
 lang: fr
 ---
 
-Pour 15 gros ou 30 petits nuggets.
+Entre 15 gros ou 30 petits nuggets.
 
 # Préparation
 
@@ -29,7 +29,7 @@ Pour 15 gros ou 30 petits nuggets.
 
 ## Étape 5
 
-*Mélanger* de la {{ maïzena }}, de la {{ chapelure }} et les mêmes épices.
+*Mélanger* de la {{ maïzena }} (1 tiers), de la {{ chapelure }} (2 tiers) et les mêmes épices.
 
 ## Étape 6
 

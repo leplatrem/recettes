@@ -27,7 +27,7 @@ Le ginger bug est prêt quand il est bien pétillant.
 
 ### Étape 3
 
-*Chauffer* {{ 1,4 litre d'eau }}, {{ 150 g de sucre }} (sucre blanc ou sucre de coco), {{ 2 c.a.s de gingembre frais râpé }} et {{ une pincée de sel }}  (facultatif) jusqu'à frémissement, en remuant pour dissoudre le sucre.
+*Chauffer* {{ 1,4 litre d'eau }}, {{ 150 g de sucre }} (sucre blanc ou sucre de coco), {{ 2 c.a.s de gingembre frais }} râpé et {{ une pincée de sel }}  (facultatif) jusqu'à frémissement, en remuant pour dissoudre le sucre.
 
 Laisser *refroidir* à température ambiante pour que le gingembre infuse.
 
@@ -39,7 +39,7 @@ Laisser *refroidir* à température ambiante pour que le gingembre infuse.
 
 *Remplir* des bouteilles pour soda en plastique en laissant environ {{ 5 cm d'espace }} en haut de chaque bouteille. Fermer hermétiquement.
 
-**Note**: si vous risquez d'oublier de surveiller la fermentation, les bouteilles en plastique sont plus sûres. Elles doivent elles aussi être dégazées régulièrement, mais ont moins de risques d'éclater.
+__Note__: si vous risquez d'oublier de surveiller la fermentation, les bouteilles en plastique sont plus sûres. Elles doivent elles aussi être dégazées régulièrement, mais ont moins de risques d'éclater.
 
 ### Étape 6
 
