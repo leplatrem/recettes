@@ -26,7 +26,7 @@ lang: fr
 
 ## Étape 5
 
-*Ajouter* {{ 2 cas de sucre }}.
+*Ajouter* {{ 2 cas de sucre }} et un {{ verre d'eau }}.
 
 ## Étape 6
 
