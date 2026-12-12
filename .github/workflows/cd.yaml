@@ -36,8 +36,7 @@ jobs:
         env:
           EXTRA_ARGS: ${{ vars.EXTRA_ARGS }}
         run: |
-          read -r -a extra_args <<< "$EXTRA_ARGS"
-          recettes build recipes --destination site "${extra_args[@]}"
+          eval "recettes build recipes --destination site $EXTRA_ARGS"
       - name: Compute picture cache key
         id: cache-key
         run: echo "key=recettes-images-${{ hashFiles('.recettes-cache/**') }}" >> "$GITHUB_OUTPUT"
