@@ -2,7 +2,7 @@
 title: Cookies
 preparation: 5min
 repos: 1h
-cuisson: 10min
+cuisson: 9min
 portions: 10
 tags: dessert, biscuits
 lang: fr
@@ -14,7 +14,7 @@ Version de Julia.
 
 ## Étape 1
 
-*Mettre le four à chauffer* à **180ºC**, chaleur statique.
+*Mettre le four à chauffer* à **200ºC**, chaleur statique.
 
 ## Étape 2
 
@@ -46,7 +46,7 @@ Laisser *reposer* **1H** minimum.
 
 ## Étape 8
 
-*Mettre au four* entre 8min et 10min.
+*Mettre au four* 9min.
 
 ## Étape 8
 
