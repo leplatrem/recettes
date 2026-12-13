@@ -755,3 +755,159 @@ input {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Minimalist presentation; layout and behavior come from base.css. */
+
+.recipe-index h1,
+.recipe h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.search-box {
+  height: auto;
+  min-height: 44px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.search-box:focus-within {
+  box-shadow: none;
+}
+
+.tag-cloud {
+  gap: 4px 14px;
+}
+
+.tag-cloud-item,
+.tag {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: calc(0.9rem * min(var(--tag-weight, 1), 1.12));
+}
+
+.tag-cloud-item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 0;
+}
+
+.tag-cloud-item:hover,
+.tag-cloud-item.active {
+  border-color: transparent;
+  background: transparent;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.recipe-card {
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  transition: none;
+}
+
+.recipe-card:hover {
+  transform: none;
+  border-color: var(--line);
+  box-shadow: none;
+}
+
+.recipe-card:hover h2 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.recipe-card:hover .card-image {
+  opacity: 1;
+}
+
+.card-image {
+  border-radius: 0;
+  opacity: 1;
+}
+
+.recipe-card h2 {
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+
+.tag-cloud-item [data-tag-count] {
+  color: var(--faint);
+}
+
+.recipe-tags {
+  gap: 4px 12px;
+}
+
+.tag {
+  padding: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.recipe-card .tag {
+  padding: 0;
+}
+
+@media (max-width: 480px) {
+  .recipe-card:not(.has-image) > a {
+    padding-left: 12px;
+  }
+
+  .recipe-card h2 {
+    font-size: 1.25rem;
+  }
+}
+
+.detail-nav a {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.detail-nav a:hover {
+  color: var(--accent);
+}
+
+.ingredients {
+  padding: 18px 0;
+  border: 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.ingredients-title,
+.recipe-content h1,
+.recipe-content h2,
+.recipe-content h3,
+.summary-title {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.servings button {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.servings button:hover {
+  border-color: transparent;
+  text-decoration: underline;
+}
+
+.recipe-main-image,
+.recipe-step-images figure,
+.recipe-gallery figure {
+  border-radius: 4px;
+}
