@@ -554,6 +554,16 @@ input {
   border-bottom: 1px solid var(--line-soft);
 }
 
+.ingredient-list li:last-child {
+  border-bottom: 0;
+}
+
+@media (min-width: 680px) {
+  .ingredient-list li:nth-child(2n + 1):nth-last-child(2) {
+    border-bottom: 0;
+  }
+}
+
 .recipe-content a {
   color: var(--accent);
   text-decoration: underline;
@@ -758,16 +768,74 @@ input {
 
 /* Minimalist presentation; layout and behavior come from base.css. */
 
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/BarlowCondensed-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/BarlowCondensed-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("fonts/Literata-Variable.ttf") format("truetype");
+}
+
+:root {
+  --serif: "Literata", Georgia, serif;
+  --sans:
+    "Barlow Condensed", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color-scheme: light;
+  --ink: #242821;
+  --muted: #77796f;
+  --faint: #a4a399;
+  --tag-ink: #66685e;
+  --paper: #f7f2eb;
+  --surface: #eeeeee;
+  --placeholder: #eae2d6;
+  --line: #eae2d6;
+  --line-soft: #eae2d6;
+  --line-hover: #8b9a6e;
+  --accent: #8b9a6e;
+  --accent-soft: #eae2d6;
+  --accent-ink: #48513a;
+  --focus: #8b9a6e;
+  --focus-ring: #8b9a6e26;
+  --shadow: #3a29100c;
+  --knob: #eeeeee;
+}
+
+body {
+  font-size: 1.2rem;
+}
+
 .recipe-index h1,
 .recipe h1 {
-  font-size: clamp(2rem, 6vw, 3rem);
-  letter-spacing: -0.03em;
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
   line-height: 1.1;
 }
 
+@media (min-width: 680px) {
+  .recipe-grid {
+    column-gap: 60px;
+  }
+}
 .search-box {
   height: auto;
   min-height: 44px;
+  padding-left: 5px;
   border: 0;
   border-bottom: 1px solid var(--line);
   border-radius: 0;
@@ -780,6 +848,7 @@ input {
 
 .tag-cloud {
   gap: 4px 14px;
+  margin-left: 5px;
 }
 
 .tag-cloud-item,
@@ -788,13 +857,13 @@ input {
   border-radius: 0;
   background: transparent;
   color: var(--muted);
-  font-size: calc(0.9rem * min(var(--tag-weight, 1), 1.12));
+  font-size: 1.12rem;
 }
 
 .tag-cloud-item {
   display: flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 30px;
   padding: 6px 0;
 }
 
@@ -813,6 +882,11 @@ input {
   border-radius: 0;
   background: transparent;
   transition: none;
+}
+
+.recipe-card > a,
+.recipe-card.has-image > a {
+  padding-left: 0;
 }
 
 .recipe-card:hover {
@@ -836,7 +910,7 @@ input {
 }
 
 .recipe-card h2 {
-  font-size: 1.45rem;
+  font-size: 1.75rem;
   letter-spacing: -0.02em;
 }
 
@@ -856,15 +930,12 @@ input {
 
 .recipe-card .tag {
   padding: 0;
+  font-size: 0.9rem;
 }
 
 @media (max-width: 480px) {
-  .recipe-card:not(.has-image) > a {
-    padding-left: 12px;
-  }
-
   .recipe-card h2 {
-    font-size: 1.25rem;
+    font-size: 1.5rem;
   }
 }
 
@@ -872,6 +943,7 @@ input {
   border: 0;
   border-radius: 0;
   background: transparent;
+  width: unset;
 }
 
 .detail-nav a:hover {
