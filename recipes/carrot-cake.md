@@ -8,7 +8,7 @@ tags: dessert, gâteau
 lang: fr
 ---
 
-De Guillaume S.
+De Christophe S.
 
 # Préparation
 
