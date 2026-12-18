@@ -34,7 +34,7 @@ lang: fr
 
 ## Étape 6
 
-*Monter* {{ 40cl de crème fleurette }} en chantilly et l’*incorporer* à la préparation.
+*Monter* {{ 40cl de crème à fouetter 35% }} en chantilly et l’*incorporer* à la préparation.
 
 ## Étape 7
 
@@ -47,3 +47,10 @@ lang: fr
 ## Étape 9
 
 *Mettre au congélateur* pendant au moins 12 h avant de servir.
+
+## Notes
+
+### Servir avec un coulis de fruits rouge
+
+Bouillir 300g de fruits rouge, 2 c-a-s de jus de citron, 2 c-a-s d'eau, 60g de sucre. Bien mixer.
+
